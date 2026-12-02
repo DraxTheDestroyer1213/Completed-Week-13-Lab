@@ -8,4 +8,4 @@ This program creates readme files
 
 ## Running:
 
-Run with the command `java Problem1`
+Run with the command 'java program1'
